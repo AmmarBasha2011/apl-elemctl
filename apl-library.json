@@ -1,0 +1,20 @@
+{
+  "name": "elemctl",
+  "package": "elemctl",
+  "version": "1.0.0",
+  "title": "مكتبة elemctl — مكتبة elemctl للغة APL للغة APL",
+  "description": "مكتبة elemctl للغة APL. كلمات عربية للغة APL تلف حزمة elemctl.",
+  "entry": "elemctl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "elemctl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "elemctl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-elemctl"
+}
