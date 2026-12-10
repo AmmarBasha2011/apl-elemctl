@@ -3,7 +3,7 @@
  "package": "elemctl",
  "version": "1.0.0",
  "title": "مكتبة elemctl للغة APL",
- "description": "مكتبة elemctl للغة APL. كلمات عربية للغة APL تلف حزمة elemctl.",
+ "description": "إدارة تطبيقات 1C:Element بأسماء عربية: الإعدادات وقراءتها من البيئة.",
  "entry": "elemctl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
